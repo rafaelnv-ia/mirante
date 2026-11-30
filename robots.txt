@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rafaelnv-ia.github.io/mirante/sitemap.xml
